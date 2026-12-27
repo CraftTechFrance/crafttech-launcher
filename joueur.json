@@ -1,0 +1,6 @@
+{
+  "canal": "joueur",
+  "version": "2.10.0",
+  "windows": {"url": "joueur/2.10.0/windows.bin", "iv": "VHmJOnIbzknYZhzNl5rRng==", "sha256": "b31b4b705955dc71d082ffbd7b02f143d2bf51c4871e1373efee26a095034fea", "taille": 1026048},
+  "jar": {"url": "joueur/2.10.0/jar.bin", "iv": "nu+gI3iI82ZoDjHjFhYjkA==", "sha256": "f52eda0a343ac76ac00274f933471733c23283d9d72e447eba812dcc40ab365b", "taille": 894425}
+}
