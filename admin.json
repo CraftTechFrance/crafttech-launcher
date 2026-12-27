@@ -1,5 +1,5 @@
 {
   "canal": "admin",
-  "version": "2.10.0",
-  "windows": {"url": "admin/2.10.0/windows.bin", "iv": "mPkCSp4rZvhVojaIc5idlg==", "sha256": "7bc14ff2b4a048ad64b77f87761a32736ca8a418ac07b6942989784190407eb5", "taille": 4091904}
+  "version": "2.11.0",
+  "windows": {"url": "admin/2.11.0/windows.bin", "iv": "4JYz1L7rrD+1/PQfmiy6dA==", "sha256": "778b7f859539242a409091cd925d94b2ee8130e74273f5afe03f26b8aec997b1", "taille": 8040960}
 }

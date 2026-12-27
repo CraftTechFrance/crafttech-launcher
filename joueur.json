@@ -1,6 +1,6 @@
 {
   "canal": "joueur",
-  "version": "2.10.0",
-  "windows": {"url": "joueur/2.10.0/windows.bin", "iv": "VHmJOnIbzknYZhzNl5rRng==", "sha256": "b31b4b705955dc71d082ffbd7b02f143d2bf51c4871e1373efee26a095034fea", "taille": 1026048},
-  "jar": {"url": "joueur/2.10.0/jar.bin", "iv": "nu+gI3iI82ZoDjHjFhYjkA==", "sha256": "f52eda0a343ac76ac00274f933471733c23283d9d72e447eba812dcc40ab365b", "taille": 894425}
+  "version": "2.11.0",
+  "windows": {"url": "joueur/2.11.0/windows.bin", "iv": "MrADF/xtCxBtTLPxYaTImQ==", "sha256": "aaf31f166026f7290dbb34d7e23c053613b2f3ced9e00189ae8281197823409b", "taille": 7350784},
+  "jar": {"url": "joueur/2.11.0/jar.bin", "iv": "0E2YEUB1UXjsZhvZETPQog==", "sha256": "407909fee7abfbd1eedd80d6384a09b6b5348ece337410b81cb3623197f1289c", "taille": 6868106}
 }
