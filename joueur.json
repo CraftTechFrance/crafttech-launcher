@@ -1,7 +1,5 @@
 {
   "canal": "joueur",
-  "version": "2.13.1",
-  "windows": {"url": "joueur/2.13.1/windows.bin", "iv": "f7zBxGRn7WxvewOAwe6tdA==", "sha256": "3e05496b2847071fe1c694b7ea3dc1d9286469e1f73be23c526cdd71dfa8b8ce", "taille": 10625024},
-  "windowsExe": {"url": "joueur/2.13.1/CraftTech-Launcher.exe", "sha256": "3e05496b2847071fe1c694b7ea3dc1d9286469e1f73be23c526cdd71dfa8b8ce", "taille": 10625024},
-  "jar": {"url": "joueur/2.13.1/jar.bin", "iv": "OwQkugkFTSeNLAM9h2Unbg==", "sha256": "5e64bcc5d00369d626e4c045c3b3e902c13cd78607efe64f81f8de3bba41094d", "taille": 10144115}
+  "version": "2.16.0",
+  "jar": {"url": "joueur/2.16.0/jar.bin", "iv": "GbyO0+D2R9ZHKepLGmwv5w==", "sha256": "b6b375c854b4a74fe2b757c6bf9a58006a5711b4c66de6698b3d823e67860915", "taille": 10106281}
 }
